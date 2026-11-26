@@ -7,4 +7,4 @@ In my [Stock Movement Predictor](https://github.com/tanm08/Stock-Movement-Predic
 My [Student Performance Indicator](https://github.com/tanm08/mlproject) shows another side of my work: preparing student records for analysis and building a repeatable workflow for training and evaluating models.
 
 **Let’s connect**  
-[LinkedIn](https://www.linkedin.com/in/tanmay-nagare-4b897b345) · [Portfolio](https://tanm08.github.io/)
+[LinkedIn](https://www.linkedin.com/in/tanmay-nagare) · [Portfolio](https://tanm08.github.io/)
